@@ -4,6 +4,12 @@ body {
     margin: 0;
     padding: 0;
 }
+
+::selection {
+    background-color: #1877f2; 
+    color: white; 
+}
+
 a {
     color: #1877f2;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -60,6 +66,7 @@ a:active {
     padding: 30px;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
 }
+
 #superbar {
     position: fixed;
     bottom: 0;
@@ -88,14 +95,16 @@ a:active {
 
 #message {
     padding: 12px;
-    max-width: 1000px;
     max-height: 50px;
     border: 1px solid #ccc;
     border-radius: 4px;
-    box-sizing: border-box;
     margin-left: auto;
     margin-right: auto;
     resize: none;
+    max-width: 100%;
+    width: 100%;
+    box-sizing: border-box;
+
 }
 
 #new_bio {
