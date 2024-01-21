@@ -5,6 +5,16 @@ body {
     padding: 0;
     color: white;
 }
+
+::selection {
+    background-color: #1877f2; 
+    color: white; 
+}
+
+video {
+  max-width: 100%;
+}
+
 a {
     color: #1877f2;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -60,6 +70,7 @@ a:active {
     border-radius: 8px;
     padding: 30px;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    color: white;
 }
 #superbar {
     position: fixed;
@@ -88,6 +99,7 @@ a:active {
 }
 
 #message {
+    color: white;
     padding: 12px;
     max-width: 1000px;
     max-height: 50px;
@@ -111,6 +123,8 @@ a:active {
     resize: none;
     margin-left: 50px;
     margin-right: 50px;
+    background-color: #272727;
+    color: white
 }
 #new_pfp {
     padding: 12px;
@@ -123,6 +137,8 @@ a:active {
     resize: none;
     margin-left: 50px;
     margin-right: 50px;
+    background-color: #272727;
+    color: white;
 }
 .message .user {
     font-weight: bold;
