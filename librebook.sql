@@ -1,14 +1,13 @@
 -- phpMyAdmin SQL Dump
--- version 4.9.0.1
+-- version 5.2.2
 -- https://www.phpmyadmin.net/
 --
--- Host: sql308.infinityfree.com
--- Generation Time: Mar 01, 2025 at 05:42 PM
--- Server version: 10.6.19-MariaDB
--- PHP Version: 7.2.22
+-- Host: localhost
+-- Generation Time: Jul 10, 2025 at 03:41 PM
+-- Server version: 10.11.11-MariaDB
+-- PHP Version: 8.2.28
 
 SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
-SET AUTOCOMMIT = 0;
 START TRANSACTION;
 SET time_zone = "+00:00";
 
@@ -19,7 +18,7 @@ SET time_zone = "+00:00";
 /*!40101 SET NAMES utf8mb4 */;
 
 --
--- Database: `if0_35666608_messages`
+-- Database: `librebook`
 --
 
 -- --------------------------------------------------------
@@ -57,8 +56,23 @@ CREATE TABLE `messages` (
 CREATE TABLE `profiles` (
   `username` varchar(255) DEFAULT NULL,
   `pfp` varchar(255) DEFAULT NULL,
-  `bio` varchar(255) DEFAULT NULL
+  `bio` varchar(255) DEFAULT NULL,
+  `PROCOLOUR` varchar(255) DEFAULT '#1877f2',
+  `bimg` varchar(255) DEFAULT 'none'
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `reactions`
+--
+
+CREATE TABLE `reactions` (
+  `id` int(11) NOT NULL,
+  `messageid` int(11) NOT NULL,
+  `username` varchar(255) NOT NULL,
+  `reaction` enum('like','dislike','love','shock') DEFAULT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_520_ci;
 
 -- --------------------------------------------------------
 
@@ -93,6 +107,13 @@ ALTER TABLE `profiles`
   ADD UNIQUE KEY `unique_username` (`username`);
 
 --
+-- Indexes for table `reactions`
+--
+ALTER TABLE `reactions`
+  ADD PRIMARY KEY (`id`),
+  ADD UNIQUE KEY `message_id` (`messageid`,`username`,`reaction`);
+
+--
 -- Indexes for table `users`
 --
 ALTER TABLE `users`
@@ -106,6 +127,12 @@ ALTER TABLE `users`
 -- AUTO_INCREMENT for table `messages`
 --
 ALTER TABLE `messages`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+
+--
+-- AUTO_INCREMENT for table `reactions`
+--
+ALTER TABLE `reactions`
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
 
 --
