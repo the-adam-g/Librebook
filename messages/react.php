@@ -49,8 +49,8 @@ $emoji = isset($_GET['react']) ? $_GET['react'] : '';
         echo "Reaction removed.";
         header('Location:../main.php');
     } else {
-        $query = $pdo->prepare("INSERT INTO reactions (`messageid`, `username`, `reaction`) VALUES (?, ?, ?)");
-        $query->execute([$mesid, $username, $emoji]);
+        $query = $pdo->prepare("INSERT INTO reactions (`messageid`, `username`, `reaction`, `userid`) VALUES (?, ?, ?, ?)");
+        $query->execute([$mesid, $username, $emoji, $userId]);
         echo "Reaction added.";
         header('Location:../main.php');
     }

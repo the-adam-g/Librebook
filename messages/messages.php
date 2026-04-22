@@ -33,7 +33,7 @@ function extractID($string) {
     return $string;
 }
 
-function savepost($id) { //lowkey just copied the following user logic here. therandomspoon - 05/08/2025 12:04 UTC
+function savepost($id) { //lowkey just copied the following user logic here. Adam Gillion - 05/08/2025 12:04 UTC
     global $pdo;
     $username = $_SESSION['username'];
 
