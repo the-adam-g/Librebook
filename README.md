@@ -10,12 +10,6 @@ Librebook the free, secure, not selling your data social media solution made by 
 [![Issues](https://img.shields.io/github/issues/the-adam-g/librebook?color=important)](https://github.com/the-adam-g/librebook/issues)
 [![Pull Requests](https://img.shields.io/github/issues-pr/the-adam-g/librebook?color=blueviolet)](https://github.com/the-adam-g/librebook/pulls)
 
-## Developers
-- Lead developer: Adam Gillion
-
-## Major Contributors
-Bing AI - Contributed Leo the lion (mascot of librebook)
-
 First version (genesis) finished on the 22/12/2023 and released on github.
 
 # Components required
@@ -73,11 +67,6 @@ First version (genesis) finished on the 22/12/2023 and released on github.
 <hr>
 
 # Welcome to Librebook !
-Librebook is the free, intended to be private social media made by the solo developer Adam Gillion. Librebook is intended to be open source and to exist for others to expand on and host while enjoying their data not being sold.</p>
-## Developers
-- Lead developer: Adam Gillion
-- Bing AI: Contributed a lot of the login code as i have no idea what im doing. Also made the code SQL and HTML injection proof
-## Major Contributors
-Golddominik893 - i intended to steal a lot of code from Golddominik893 for the login system but i got confused cos im a bit stupid.
-Bing AI - Surprisingly good and free image generation. Contributed Leo the lion (mascot of librebook)
+Librebook is the free, intended to be private social media. Librebook is intended to be open source and to exist for others to expand on and host while enjoying their data not being sold.</p>
+
 First version (genesis) finished on the 22/12/2023 and released on github.
