@@ -59,8 +59,4 @@ if (isset($_SESSION['user_id'])) {
         </section>
         <br></br> 
     </section>
-    <br><br>
-    <div class="creditbar">
-        <p>Librebook was created by Adam Gillion</p>
-    </div>
 </body>
